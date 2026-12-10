@@ -235,3 +235,12 @@ body.text-larger .credentials div, body.text-larger .contact-links a { font-size
   body { font-size: 17px; }
   .accessibility-actions button { font-size: 13px; }
 }
+
+
+/* Correção de contraste do texto na seção escura de conexões */
+.connections .connections-copy {
+  color: #fff3d6;
+}
+body.high-contrast .connections .connections-copy {
+  color: #fff !important;
+}
