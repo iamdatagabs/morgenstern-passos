@@ -46,3 +46,10 @@ Edite os textos e links diretamente em `index.html`. As fotografias estão em `a
 - Os links de ORCID, Lattes, Instagram e e-mail foram inseridos conforme as informações fornecidas.
 - O site não possui backend nem coleta dados.
 - As fontes são carregadas do Google Fonts; se indisponíveis, há fontes alternativas locais.
+
+
+## Acessibilidade
+A interface inclui controles para ampliar/reduzir texto, ativar alto contraste e restaurar as configurações. Também contempla foco visível, navegação por teclado, regiões semânticas, texto alternativo nas fotografias e respeito à preferência por movimento reduzido. Esses recursos são uma base de acessibilidade e devem ser validados com ferramentas automáticas e testes com pessoas com deficiência.
+
+## Reconhecimentos
+A seção de reconhecimentos está estruturada, mas os prêmios e distinções individuais ainda precisam ser preenchidos e confirmados pelos titulares.
