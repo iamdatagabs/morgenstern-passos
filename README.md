@@ -52,4 +52,9 @@ Edite os textos e links diretamente em `index.html`. As fotografias estão em `a
 A interface inclui controles para ampliar/reduzir texto, ativar alto contraste e restaurar as configurações. Também contempla foco visível, navegação por teclado, regiões semânticas, texto alternativo nas fotografias e respeito à preferência por movimento reduzido. Esses recursos são uma base de acessibilidade e devem ser validados com ferramentas automáticas e testes com pessoas com deficiência.
 
 ## Reconhecimentos
-A seção de reconhecimentos está estruturada, mas os prêmios e distinções individuais ainda precisam ser preenchidos e confirmados pelos titulares.
+A seção reúne os seguintes prêmios e distinções, informados pelos titulares:
+
+- **Daiane Morgenstern (2025):** Prêmio Jabuti Acadêmico, pela obra *Nutrição Inclusiva*, eleita melhor livro da categoria Nutrição e Ciência de Alimentos.
+- **Gabriel Passos (2026):** Melhor Apresentação no Congresso de Cirurgia Cardiovascular Norte Paranaense (SCCNP), pelo trabalho sobre disparidades regionais na cirurgia cardíaca pelo SUS.
+- **Gabriel Passos (2023):** 2º Melhor Trabalho de Orientação na premiação SBIAgro/SBC, pelo trabalho de Gabriel Tonon Cimatti (UEPG) sobre reconhecimento de padrões de produtividade de milho com few-shot learning.
+- **Gabriel Passos (2022):** Láurea Acadêmica (*Cum Laude*) da Universidade Federal de Viçosa, pelo melhor desempenho entre os alunos da graduação.
