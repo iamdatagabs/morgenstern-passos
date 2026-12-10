@@ -156,3 +156,82 @@ h1 em, h2 em, h3 em { color: var(--olive); font-weight: 500; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* Acessibilidade: leitura ampliada, foco visível e contraste */
+:root {
+  --text-primary: #202719;
+  --text-secondary: #414a34;
+  --focus-ring: #8a4b00;
+}
+body { color: var(--text-primary); font-size: 17px; line-height: 1.7; }
+.hero-lede, .profile-bio, .section-intro, .connections-copy { color: var(--text-secondary); }
+.profile-bio, .section-intro, .hero-lede, .connections-copy { font-size: 16px; }
+.credentials div, .contact-links a { font-size: 14px; }
+.button { min-height: 48px; padding: 0 20px; font-size: 13px; }
+.contact-cards strong { font-size: 13px; }
+.image-index { font-size: 11px; }
+.copyright { font-size: 12px; }
+.accessibility-tools {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px 6vw; background: #f7f0df; border-bottom: 1px solid var(--line);
+}
+.accessibility-label { font-size: 13px; font-weight: 700; }
+.accessibility-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.accessibility-actions button {
+  min-height: 44px; padding: 8px 14px; border: 2px solid #2f3a1f;
+  border-radius: 3px; background: #fff; color: #202719; font: 700 14px var(--sans);
+  cursor: pointer;
+}
+.accessibility-actions button:hover { background: #cfea8a; }
+.accessibility-actions button[aria-pressed="true"] { background: #2f3a1f; color: #fff3d6; }
+button:focus-visible, a:focus-visible {
+  outline: 3px solid var(--focus-ring); outline-offset: 4px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.awards { padding-top: 90px; padding-bottom: 100px; }
+.awards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.award-card { padding: 30px; background: #f4edda; border: 1px solid var(--line); }
+.award-number { font-size: 12px; letter-spacing: .12em; font-weight: 700; color: #46502f; }
+.award-card h3 { font-size: 30px; margin: 22px 0 12px; }
+.award-card p { font-size: 16px; line-height: 1.7; color: #454d37; }
+.award-note { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700; color: #46502f; }
+body.high-contrast {
+  --cream: #fff; --forest: #000; --olive: #000; --sage: #fff; --amber: #ffeb00;
+  --line: #000; background: #fff; color: #000;
+}
+body.high-contrast p, body.high-contrast .hero-lede,
+body.high-contrast .profile-bio, body.high-contrast .section-intro,
+body.high-contrast .connections-copy, body.high-contrast .eyebrow,
+body.high-contrast .hero-caption, body.high-contrast .hero-bottom-note,
+body.high-contrast .credentials span, body.high-contrast .contact-links a span,
+body.high-contrast .copyright { color: #222 !important; }
+body.high-contrast .site-header, body.high-contrast .profiles,
+body.high-contrast .contact, body.high-contrast .awards { background: #fff; }
+body.high-contrast .connections, body.high-contrast .intro-band,
+body.high-contrast .button-dark { background: #000; color: #fff; }
+body.high-contrast .award-card { background: #fff; border: 2px solid #000; }
+body.high-contrast .accessibility-tools { background: #fff; border-color: #000; }
+body.high-contrast .accessibility-actions button { background: #fff; color: #000; border-color: #000; }
+body.high-contrast .accessibility-actions button[aria-pressed="true"] { background: #000; color: #fff; }
+body.high-contrast a { text-decoration-thickness: 2px; }
+body.text-large { font-size: 120%; }
+body.text-large .section-intro, body.text-large .connections-copy { font-size: 19px; }
+body.text-large .credentials div, body.text-large .contact-links a { font-size: 16px; }
+body.text-larger { font-size: 135%; }
+body.text-larger .section-intro, body.text-larger .connections-copy { font-size: 21px; }
+body.text-larger .credentials div, body.text-larger .contact-links a { font-size: 18px; }
+@media (max-width: 800px) {
+  .accessibility-tools { padding: 12px 5vw; align-items: flex-start; flex-direction: column; }
+  .accessibility-actions { width: 100%; }
+  .accessibility-actions button { flex: 1 1 auto; }
+  .awards { padding-top: 70px; padding-bottom: 75px; }
+  .awards-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 460px) {
+  body { font-size: 17px; }
+  .accessibility-actions button { font-size: 13px; }
+}
