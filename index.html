@@ -25,11 +25,24 @@
     </a>
     <nav class="desktop-nav" aria-label="Navegação principal">
       <a href="#trajetorias">Trajetórias</a>
+      <a href="#reconhecimentos">Destaques</a>
       <a href="#conexoes">Conexões</a>
       <a href="#contato">Contato</a>
     </nav>
     <a class="header-link" href="#trajetorias">Conheça nossas trajetórias <span aria-hidden="true">↗</span></a>
   </header>
+
+
+  <aside class="accessibility-tools" aria-label="Ferramentas de acessibilidade">
+    <span class="accessibility-label">Acessibilidade</span>
+    <div class="accessibility-actions">
+      <button type="button" id="font-decrease" aria-label="Diminuir tamanho do texto" title="Diminuir texto">A−</button>
+      <button type="button" id="font-increase" aria-label="Aumentar tamanho do texto" title="Aumentar texto">A+</button>
+      <button type="button" id="contrast-toggle" aria-pressed="false">Alto contraste</button>
+      <button type="button" id="accessibility-reset">Restaurar</button>
+    </div>
+    <span class="sr-only" id="accessibility-status" aria-live="polite"></span>
+  </aside>
 
   <main id="conteudo">
     <section class="hero">
@@ -113,6 +126,29 @@
           </div>
         </div>
       </article>
+    </section>
+
+
+    <section class="awards section-wrap" id="reconhecimentos">
+      <div class="section-heading">
+        <p class="eyebrow">Reconhecimentos</p>
+        <h2>Pesquisa, dedicação<br><em>e conquistas.</em></h2>
+        <p class="section-intro">Uma seleção de prêmios, distinções acadêmicas, reconhecimentos e marcos importantes de nossas trajetórias.</p>
+      </div>
+      <div class="awards-grid">
+        <article class="award-card">
+          <span class="award-number">01 / DAIANE</span>
+          <h3>Daiane Morgenstern</h3>
+          <p>Prêmios, distinções e reconhecimentos acadêmicos e profissionais.</p>
+          <span class="award-note">Conteúdo a ser incluído</span>
+        </article>
+        <article class="award-card">
+          <span class="award-number">02 / GABRIEL</span>
+          <h3>Gabriel Passos</h3>
+          <p>Prêmios científicos, menções honrosas e reconhecimentos profissionais.</p>
+          <span class="award-note">Conteúdo a ser incluído</span>
+        </article>
+      </div>
     </section>
 
     <section class="connections" id="conexoes">
