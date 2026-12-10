@@ -244,3 +244,103 @@ body.text-larger .credentials div, body.text-larger .contact-links a { font-size
 body.high-contrast .connections .connections-copy {
   color: #fff !important;
 }
+
+
+/* Seção temática: doenças raras como fio condutor */
+.rare-cause {
+  padding-top: 105px;
+  padding-bottom: 110px;
+}
+.rare-cause-heading {
+  max-width: 760px;
+  margin-bottom: 48px;
+}
+.rare-cause-heading h2 {
+  font-size: clamp(43px, 5vw, 66px);
+  line-height: 1.08;
+  margin-bottom: 22px;
+}
+.rare-cause-heading > p:last-child {
+  max-width: 690px;
+  color: #454d37;
+  font-size: 16px;
+  line-height: 1.9;
+}
+.rare-cause-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 42px;
+}
+.rare-field {
+  padding: 30px;
+  background: #f4edda;
+  border: 1px solid var(--line);
+}
+.rare-field-index {
+  display: block;
+  color: #46502f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  margin-bottom: 22px;
+}
+.rare-field h3 {
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+.rare-field > p {
+  color: #454d37;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 22px;
+}
+.rare-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rare-tags span {
+  display: inline-block;
+  padding: 8px 11px;
+  border: 1px solid rgba(47,58,31,.3);
+  color: #354025;
+  font-size: 11px;
+  line-height: 1.4;
+}
+.rare-cause-convergence {
+  max-width: 850px;
+  padding-left: 25px;
+  border-left: 3px solid var(--olive);
+}
+.rare-cause-convergence p {
+  color: #454d37;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+.rare-cause-convergence strong {
+  display: block;
+  margin-top: 26px;
+  color: var(--forest);
+  font: 600 clamp(21px, 2.5vw, 28px)/1.45 var(--serif);
+}
+body.high-contrast .rare-field {
+  background: #fff;
+  border: 2px solid #000;
+}
+body.high-contrast .rare-field-index,
+body.high-contrast .rare-field > p,
+body.high-contrast .rare-cause-heading > p:last-child,
+body.high-contrast .rare-cause-convergence p,
+body.high-contrast .rare-cause-convergence strong,
+body.high-contrast .rare-tags span {
+  color: #000 !important;
+}
+body.high-contrast .rare-tags span { border-color: #000; }
+@media (max-width: 800px) {
+  .rare-cause { padding-top: 75px; padding-bottom: 80px; }
+  .rare-cause-fields { grid-template-columns: 1fr; }
+  .rare-field { padding: 25px; }
+}
